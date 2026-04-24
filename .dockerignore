@@ -1,0 +1,6 @@
+app/node_modules
+app/npm-debug.log*
+app/build
+.git
+*.md
+docker-compose.yml
